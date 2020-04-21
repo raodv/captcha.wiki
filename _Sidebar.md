@@ -1,9 +1,6 @@
 ## 后端接入
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [Getting Started with Kingfisher](https://github.com/anji-plus/captcha/wiki/java%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%85%A5)
 
 ## web端接入
 
