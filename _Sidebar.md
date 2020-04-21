@@ -1,6 +1,6 @@
 ## 后端接入
 
-* [Getting Started with Kingfisher](https://github.com/anji-plus/captcha/wiki/java%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%85%A5)
+* [验证码生成和验证](https://github.com/anji-plus/captcha/wiki/java%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%85%A5)
 
 ## web端接入
 
