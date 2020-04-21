@@ -1,19 +1,7 @@
-## 后端接入
+## 文档列表
 
+* [java后端接入](https://github.com/anji-plus/captcha/wiki/java%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%85%A5)
+* [web端接入](https://github.com/anji-plus/captcha/wiki/java%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%85%A5)
+* [uni-app接入](https://github.com/anji-plus/captcha/wiki/java%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%85%A5)
+* [flutter接入](https://github.com/anji-plus/captcha/wiki/java%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%85%A5)
 * [验证码生成和验证](https://github.com/anji-plus/captcha/wiki/java%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%85%A5)
-
-## web端接入
-
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-
-## uni-app接入
-
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
-
-## flutter接入
-
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
