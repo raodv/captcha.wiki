@@ -5,3 +5,4 @@
 * [uni-app接入](https://github.com/anji-plus/captcha/wiki/uni-app)
 * [flutter接入](https://github.com/anji-plus/captcha/wiki/flutter)
 * [调用接口详情](https://github.com/anji-plus/captcha/wiki/api)
+* [Q&A](https://github.com/anji-plus/captcha/wiki/Q&A)
