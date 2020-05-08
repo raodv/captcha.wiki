@@ -2,11 +2,10 @@
 ### 2.3.1 兼容性
 IE8+、Chrome、Firefox.(其他未测试)
 ### 2.3.2 初始化组件
-**将view/web/src/components/verifition文件夹copy到自己项目中**
+2.1 引入或者下载组件到项目中
 
-下载相关依赖
-   npm install axios    crypto-js   -S
-<br>前端引入vue组件
+2.2 下载组件所需要的依赖插件: npm install axios    crypto-js   -S
+　　
 
 基础示例
 ```javascript
