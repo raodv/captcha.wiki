@@ -2,11 +2,13 @@
 ### 2.3.1 兼容性
 IE8+、Chrome、Firefox.(其他未测试)
 ### 2.3.2 初始化组件
-**将view-web-src-components-verifition文件夹copy到自己项目中**
+**将view/web/src/components/verifition文件夹copy到自己项目中**
 
-引入前端vue组件, npm install axios    crypto-js   -S
-// 基础用例
+下载相关依赖
+   npm install axios    crypto-js   -S
+<br>前端引入vue组件
 
+基础示例
 ```javascript
 <template>
 	<Verify
@@ -14,8 +16,11 @@ IE8+、Chrome、Firefox.(其他未测试)
 		:mode="'fixed'"     //调用的模式
 		:captchaType="'blockPuzzle'"    //调用的类型 点选或者滑动   
 		:imgSize="{ width: '330px', height: '155px' }"//图片的大小对象
-	></Verify
+                :ref="verify"
+	></Verify>
 </template>
+
+****注: mode为"pop"时,使用组件需要给组件添加ref值,并且手动调用show方法 例: this.$refs.verify.show()****
 
 <script>
 //引入组件
@@ -27,14 +32,17 @@ export default {
 	}
 	methods:{
 		success(params){
-		// params 返回的二次验证参数
+		  // params 返回的二次验证参数, 在要实现的功能中需要回传给服务器进行二次验证
 		}
 	}
 }
-</script>
+</script> 
 ```
+## 注意事项
+#### 后端请求地址根据部署情况到:verifition/utils/axios.js 第五行 axios.defaults.baseURL = process.env.BASE_API 修改路劲
+#### 后端参数请求格式到 : verifition/utils/axios.js 第23行  注释掉或者修改成自己的加密方式
 
-### 2.3.3 事件
+### 2.3.3 事件## 
 
 |  参数 | 说明  |
 | ------------ | ------------ |
@@ -51,5 +59,3 @@ export default {
 | vSpace  | 验证码图片和移动条容器的间隔，默认单位是px。如：间隔为5px，设置vSpace:5  |
 | explain  |  滑动条内的提示，不设置默认是：'向右滑动完成验证' |
 |  imgSize |  其中包含了width、height两个参数，分别代表图片的宽度和高度，支持百分比方式设置 如:{width:'100%',height:'200px'} |
-| blockSize  | 其中包含了width、height两个参数，分别代表拼图块的宽度和高度，如:{width:'40px',height:'40px'}  |
-| barSize  | 其中包含了width、height两个参数，分别代表滑动条的宽度和高度，支持百分比方式设置，如:{width:'100%',height:'40px'}  |
