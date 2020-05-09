@@ -36,8 +36,10 @@ export default {
 </script>
 ```
 
-后端请求地址根据部署情况到:verify/utils/request.js 第三行 修改路劲
-
+后端请求地址根据部署情况到:\view\uni-app\src\pages\verify\utils\request.js  第三行 修改路劲
+```javascript
+let baseUrl = "https://mirror.anji-plus.com/api"
+```
 后端参数请求格式到 : verify/utils/signUtil.js 修改
 
 ### 2.3.3 事件
