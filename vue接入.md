@@ -1,21 +1,24 @@
-    
+
 ## 2.3 前端接入
 ### 2.3.1 兼容性
 IE8+、Chrome、Firefox.(其他未测试)
 ### 2.3.2 初始化组件
-引入前端vue组件, npm install axios    crypto-js   -S
-// 基础用例
+安装请求和加密组件
+```java
+npm install axios  crypto-js   -S
+```
 
+复制vue验证码实现文件夹到自己工程对应目录下，view/vue/src/components/verifition，在登录页面插入如下代码。
 ```javascript
 <template>
 	<Verify
 		@success="'success'" //验证成功的回调函数
 		:mode="'fixed'"     //调用的模式
-		:captchaType="'blockPuzzle'"    //调用的类型 点选或者滑动   
+		:captchaType="'blockPuzzle'"    //调用的类型 点选或者滑动
 		:imgSize="{ width: '330px', height: '155px' }"//图片的大小对象
 	></Verify
 </template>
-
+****注: mode为"pop"时,使用组件需要给组件添加ref值,并且手动调用show方法 例: this.$refs.verify.show()****
 <script>
 //引入组件
 import Verify from "./../../components/verifition/Verify";
@@ -26,12 +29,15 @@ export default {
 	}
 	methods:{
 		success(params){
-		// params 返回的二次验证参数
+		  // params 返回的二次验证参数, 和登录参数一起回传给登录接口，方便后台进行二次验证
 		}
 	}
 }
 </script>
 ```
+## 注意事项
+#### 后端请求地址根据部署情况到:verifition/utils/axios.js 第五行 axios.defaults.baseURL = process.env.BASE_API 修改路劲
+#### 后端参数请求格式到 : verifition/utils/axios.js 第23行  注释掉或者修改成自己的加密方式
 
 ### 2.3.3 事件
 
