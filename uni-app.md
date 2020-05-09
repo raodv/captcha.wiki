@@ -4,7 +4,6 @@
 ### 2.4.2 初始化组件
 **将view/uni-app/src/pages/verify文件夹copy到自己项目中** <br/>
 **下载相关依赖, npm install crypto-js   -S** <br/>
-
 基础用例
 
 ```javascript
@@ -42,7 +41,7 @@ let baseUrl = "https://mirror.anji-plus.com/api"
 ```
 后端参数请求格式到 : verify/utils/signUtil.js 修改
 
-### 2.3.3 事件
+### 2.4.3 事件
 
 |  参数 | 说明  |
 | ------------ | ------------ |
@@ -50,7 +49,7 @@ let baseUrl = "https://mirror.anji-plus.com/api"
 | error  | 验证码匹配失败后的回调函数  |
 | ready  |  验证码初始化成功的回调函数 |
 
-### 2.3.4 验证码参数
+### 2.4.4 验证码参数
 
 | 参数  | 说明  |
 | ------------ | ------------ |
@@ -59,3 +58,5 @@ let baseUrl = "https://mirror.anji-plus.com/api"
 | vSpace  | 验证码图片和移动条容器的间隔，默认单位是px。如：间隔为5px，设置vSpace:5  |
 | explain  |  滑动条内的提示，不设置默认是：'向右滑动完成验证' |
 |  imgSize |  其中包含了width、height两个参数，分别代表图片的宽度和高度，支持百分比方式设置 如:{width:'100%',height:'200px'} |
+### 2.4.5 打包微信小程序
+npm run  dev:mp-weixin
