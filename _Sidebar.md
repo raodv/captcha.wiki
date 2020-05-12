@@ -1,6 +1,6 @@
 ## 文档列表
 
-* [2java后端接入](https://github.com/anji-plus/captcha/wiki/2.java%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%85%A5)
+* [2.java后端接入](https://github.com/anji-plus/captcha/wiki/2.java%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%85%A5)
 * [vue接入](https://github.com/anji-plus/captcha/wiki/vue%E6%8E%A5%E5%85%A5)
 * [html接入](https://github.com/anji-plus/captcha/wiki/html%E7%89%88%E6%9C%AC%E6%8E%A5%E5%85%A5)
 * [uni-app接入](https://github.com/anji-plus/captcha/wiki/uni-app)
