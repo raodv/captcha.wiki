@@ -2,6 +2,9 @@
 
 * [简介](https://github.com/anji-plus/captcha/wiki)
 * [1.java后端接入](https://github.com/anji-plus/captcha/wiki/1.java%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%85%A5)
+> [小于1.2.0版本](https://github.com/anji-plus/captcha/wiki/1.java%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%85%A5)
+
+> [大于1.2.0版本](https://github.com/anji-plus/captcha/wiki/1.java%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%85%A5)
 * [2.html接入](https://github.com/anji-plus/captcha/wiki/2.html%E6%8E%A5%E5%85%A5)
 * [3.vue接入](https://github.com/anji-plus/captcha/wiki/3.vue%E6%8E%A5%E5%85%A5)
 * [4.flutter接入](https://github.com/anji-plus/captcha/wiki/4.flutter%E6%8E%A5%E5%85%A5)
