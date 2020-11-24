@@ -13,5 +13,8 @@
 * [7.ReactNative接入](https://github.com/anji-plus/captcha/wiki/7.ReactNative%E6%8E%A5%E5%85%A5)
 * [8.Android接入](https://github.com/anji-plus/captcha/wiki/8.Android%E6%8E%A5%E5%85%A5)
 * [9.iOS接入](https://github.com/anji-plus/captcha/wiki/9.iOS%E6%8E%A5%E5%85%A5)
+* [10.php接入](https://github.com/anji-plus/captcha/wiki/10.php%E6%8E%A5%E5%85%A5)
 * [Q&A](https://github.com/anji-plus/captcha/wiki/Q&A)
+
+
 
